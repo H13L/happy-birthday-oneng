@@ -206,12 +206,6 @@
                     </svg>
                     <span>Edit Ucapan</span>
                 </button>
-
-                <!-- Tombol Download HTML Siap Upload -->
-                <button onclick="downloadStandaloneHTML()" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-warmCharcoal hover:bg-warmCharcoal/90 text-cream text-xs sm:text-sm font-medium shadow-sm transition-all" title="Download file index.html siap upload ke Netlify/GitHub dengan foto & teks yang sudah diedit">
-                    <span>⬇️</span>
-                    <span class="hidden md:inline">Download Siap Upload</span>
-                </button>
             </div>
         </div>
     </header>
@@ -247,11 +241,13 @@
                 </div>
 
                 <!-- Isi Pesan Utama (Dapat Diedit) -->
-                <div id="letter-body" class="space-y-4 text-warmCharcoal/90 text-base sm:text-lg leading-relaxed font-normal whitespace-pre-line">Selamat bertambah usia ya, Oneng sayang. Terima kasih sudah hadir dan membuat hari-hariku jauh lebih hangat, penuh tawa, dan selalu punya alasan untuk bersyukur.
+                <div id="letter-body" class="space-y-4 text-warmCharcoal/90 text-base sm:text-lg leading-relaxed font-normal whitespace-pre-line">Selamat bertambah usia ya, sayang. Terima kasih sudah hadir dan membuat hari-hariku jauh lebih hangat, penuh tawa, dan selalu punya alasan untuk terus ada.
 
 Di usiamu yang baru ini, aku berdoa semoga semua hal baik selalu mendekat kepadamu. Semoga langkahmu selalu dimudahkan, hatimu selalu dilapangkan, dan senyum manismu tak pernah pudar.
 
-Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku akan selalu ada di sampingmu—mendukungmu, mendengarkan ceritamu, dan mencintaimu setiap hari.</div>
+Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku akan selalu ada di sampingmu mendukungmu, mendengarkan ceritamu, dan mencintaimu setiap hari.
+
+Terima Kasih udah bertahan 22 tahun ini ya ay, <3</div>
 
                 <!-- Tanda Tangan Pengirim -->
                 <div class="mt-8 pt-6 border-t border-blush/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -535,22 +531,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
                     <label class="block font-medium text-warmCharcoal mb-1">Nama / Tanda Tangan Pengirim</label>
                     <input type="text" id="input-sender-name" value="Orang yang selalu mengagumimu ❤️" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
                 </div>
-
-                <!-- Panel Bagikan & Export Permanen -->
-                <div class="p-4 rounded-2xl bg-blush/60 border border-dustyPink/40 space-y-2.5">
-                    <p class="font-semibold text-deepRose text-xs uppercase tracking-wider">Simpan & Bagikan ke Oneng</p>
-                    <p class="text-xs text-mutedTaupe leading-relaxed">
-                        Semua perubahan otomatis tersimpan di browser ini. Untuk dikirim ke Oneng (termasuk foto yang baru diunggah), klik <b>Download File HTML Jadi</b> lalu upload ke Netlify Drop / GitHub Pages.
-                    </p>
-                    <div class="flex flex-wrap gap-2 pt-1">
-                        <button type="button" onclick="downloadStandaloneHTML()" class="px-3.5 py-2 rounded-xl bg-warmCharcoal hover:bg-warmCharcoal/90 text-cream text-xs font-medium flex items-center gap-1.5 transition-all">
-                            <span>⬇️</span> Download File HTML Jadi (index.html)
-                        </button>
-                        <button type="button" onclick="copyShareableTextLink()" class="px-3.5 py-2 rounded-xl bg-white hover:bg-cream text-deepRose border border-dustyPink/50 text-xs font-medium flex items-center gap-1.5 transition-all">
-                            <span>🔗</span> Salin Link Kustom (Teks)
-                        </button>
-                    </div>
-                </div>
             </div>
 
             <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-blush">
@@ -597,14 +577,14 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             {
                 tag: "Voucher Kencan Manis",
                 icon: "🍨",
-                title: "Traktir Kopi & Gelato",
-                desc: "Berlaku untuk jalan sore santai sambil jajan kopi dan gelato rasa favoritmu sepuasnya!"
+                title: "Traktir Makan yang oneng mau",
+                desc: "Berlaku untuk oneng kalau mau makan sesuatu aku beliin!"
             },
             {
                 tag: "Voucher Spesial",
                 icon: "🕯️",
-                title: "Dinner Romantis Berdua",
-                desc: "Kamu bebas pilih tempat makan malam favoritmu, biar aku yang urus semuanya dari awal sampai pulang."
+                title: "Makan Romantis Berdua",
+                desc: "Kamu bebas pilih tempat makan favoritmu!."
             },
             {
                 tag: "Voucher Hiburan",
@@ -667,8 +647,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             const overlay = document.getElementById('intro-overlay');
             
             envelope.classList.add('envelope-open');
-            
-            // Mulai putar melodi lembut saat amplop dibuka
             playBirthdayMelody();
 
             setTimeout(() => {
@@ -697,13 +675,11 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
                 isPlayingMusic = true;
                 updateMusicUI(true);
 
-                // Frekuensi nada (Hz)
                 const notes = {
                     C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23,
                     G4: 392.00, A4: 440.00, Bb4: 466.16, C5: 523.25
                 };
 
-                // Melodi Happy Birthday (Nada, Durasi dalam detik)
                 const melody = [
                     [notes.C4, 0.35], [notes.C4, 0.25], [notes.D4, 0.6], [notes.C4, 0.6], [notes.F4, 0.6], [notes.E4, 1.1],
                     [notes.C4, 0.35], [notes.C4, 0.25], [notes.D4, 0.6], [notes.C4, 0.6], [notes.G4, 0.6], [notes.F4, 1.1],
@@ -718,7 +694,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
                     const osc = audioCtx.createOscillator();
                     const gain = audioCtx.createGain();
 
-                    // Suara lembut menyerupai kotak musik (sine + triangle halus)
                     osc.type = 'sine';
                     osc.frequency.setValueAtTime(freq, currentTime);
 
@@ -799,7 +774,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
 
             flame.classList.add('blown-out');
 
-            // Efek kepulan asap halus
             smokeContainer.innerHTML = '';
             for (let i = 0; i < 3; i++) {
                 const puff = document.createElement('div');
@@ -813,7 +787,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             micBtn.classList.add('hidden');
             relightBtn.classList.remove('hidden');
 
-            // Hentikan mikrofon jika aktif
             if (micStream) {
                 micStream.getTracks().forEach(track => track.stop());
                 micStream = null;
@@ -853,7 +826,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
                         return;
                     }
                     analyser.getByteFrequencyData(dataArray);
-                    // Fokus pada frekuensi rendah-menengah (suara tiupan angin)
                     let sum = 0;
                     for (let i = 0; i < 30; i++) {
                         sum += dataArray[i];
@@ -892,7 +864,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             placeholder.classList.add('hidden');
             result.classList.remove('hidden');
             
-            // Reset animasi popIn
             result.classList.remove('voucher-reveal');
             void result.offsetWidth;
             result.classList.add('voucher-reveal');
@@ -911,71 +882,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             });
         }
 
-        // -------------------------------------------------------------------
-        // 7. UPLOAD FOTO POLAROID DARI PERANGKAT PENGGUNA
-        // -------------------------------------------------------------------
-        function handlePhotoUpload(event, index) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            if (!file.type.startsWith('image/')) {
-                showToast("Mohon pilih file gambar yang valid.");
-                return;
-            }
-
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const imgElement = document.getElementById(`polaroid-img-${index}`);
-                imgElement.src = e.target.result;
-                showToast("Foto kenangan berhasil diperbarui! 📷");
-            };
-            reader.readAsDataURL(file);
-        }
-
-        // -------------------------------------------------------------------
-        // 8. MODAL KUSTOMISASI NAMA & PESAN
-        // -------------------------------------------------------------------
-        function openCustomizeModal() {
-            const modal = document.getElementById('customize-modal');
-            document.getElementById('input-partner-name').value = document.getElementById('hero-name').textContent.trim();
-            document.getElementById('input-date-badge').value = document.getElementById('display-date-badge').textContent.trim();
-            document.getElementById('input-letter-body').value = document.getElementById('letter-body').textContent.trim();
-            document.getElementById('input-sender-name').value = document.getElementById('letter-sender').textContent.trim();
-
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeCustomizeModal() {
-            const modal = document.getElementById('customize-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function saveCustomization() {
-            const newName = document.getElementById('input-partner-name').value.trim() || "Oneng";
-            const newBadge = document.getElementById('input-date-badge').value.trim() || "Happy Birthday";
-            const newBody = document.getElementById('input-letter-body').value.trim();
-            const newSender = document.getElementById('input-sender-name').value.trim();
-
-            // Perbarui semua kemunculan nama di seluruh halaman
-            const nameIds = ['intro-name', 'nav-name', 'hero-name', 'letter-salutation-name', 'cake-name', 'wish-name', 'footer-name'];
-            nameIds.forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.textContent = newName;
-            });
-
-            document.title = `Selamat Ulang Tahun, ${newName}! ✨`;
-            document.getElementById('display-date-badge').textContent = newBadge;
-            if (newBody) document.getElementById('letter-body').textContent = newBody;
-            if (newSender) document.getElementById('letter-sender').textContent = newSender;
-
-            closeCustomizeModal();
-            showToast("Ucapan berhasil diperbarui! ✨");
-        }
-
-        // -------------------------------------------------------------------
-        // 9. EFEK KONFETI PERAYAAN
         // -------------------------------------------------------------------
         // 7. UPLOAD FOTO POLAROID DENGAN KOMPRESI CANVAS + LOCALSTORAGE
         // -------------------------------------------------------------------
@@ -1028,7 +934,7 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
 
                 appState.photos[index] = compressedBase64;
                 persistStateToLocalStorage();
-                showToast("Foto kenangan tersimpan permanen di browser! 📷");
+                showToast("Foto kenangan berhasil diperbarui! 📷");
             } catch (err) {
                 console.error("Gagal memproses gambar:", err);
                 showToast("Gagal memproses foto. Coba pilih foto lain.");
@@ -1079,7 +985,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
         }
 
         function loadInitialState() {
-            // 1. Muat dari localStorage terlebih dahulu
             try {
                 const savedRaw = localStorage.getItem(STORAGE_KEY);
                 if (savedRaw) {
@@ -1090,7 +995,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
                 console.warn("Gagal memuat localStorage:", e);
             }
 
-            // 2. Cek apakah ada parameter teks kustom di URL hash (#data=...)
             try {
                 if (window.location.hash && window.location.hash.startsWith('#data=')) {
                     const encoded = window.location.hash.substring(6);
@@ -1110,7 +1014,7 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
         }
 
         // -------------------------------------------------------------------
-        // 8. MODAL KUSTOMISASI NAMA & PESAN + EXPORT HTML / LINK KUSTOM
+        // 8. MODAL KUSTOMISASI NAMA & PESAN
         // -------------------------------------------------------------------
         function openCustomizeModal() {
             const modal = document.getElementById('customize-modal');
@@ -1135,7 +1039,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             appState.letterBody = document.getElementById('input-letter-body').value.trim() || defaultState.letterBody;
             appState.senderName = document.getElementById('input-sender-name').value.trim() || defaultState.senderName;
 
-            // Sinkronkan juga caption polaroid terbaru jika baru diedit
             for (let i = 0; i < 3; i++) {
                 const capEl = document.getElementById(`polaroid-caption-${i}`);
                 if (capEl) appState.captions[i] = capEl.textContent.trim();
@@ -1144,7 +1047,7 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             applyStateToDOM();
             persistStateToLocalStorage();
             closeCustomizeModal();
-            showToast("Semua perubahan berhasil disimpan permanen! ✨");
+            showToast("Ucapan berhasil diperbarui! ✨");
         }
 
         function resetAllCustomData() {
@@ -1153,7 +1056,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             if (window.location.hash) {
                 history.replaceState(null, null, ' ');
             }
-            // Kembalikan gambar default
             const defaultImages = [
                 "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80",
                 "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80",
@@ -1167,43 +1069,15 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             showToast("Tampilan dikembalikan ke pengaturan awal.");
         }
 
-        // Fitur 1: Salin Link Kustom (menyematkan parameter teks ke URL hash)
-        function copyShareableTextLink() {
-            const textPayload = {
-                partnerName: appState.partnerName,
-                dateBadge: appState.dateBadge,
-                letterBody: appState.letterBody,
-                senderName: appState.senderName,
-                captions: appState.captions
-            };
-            const jsonStr = JSON.stringify(textPayload);
-            const encoded = btoa(unescape(encodeURIComponent(jsonStr)));
-            const baseUrl = window.location.href.split('#')[0];
-            const shareUrl = `${baseUrl}#data=${encoded}`;
-
-            const tempInput = document.createElement('input');
-            tempInput.value = shareUrl;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            document.execCommand('copy');
-            document.body.removeChild(tempInput);
-
-            showToast("Link kustom berhasil disalin! (Catatan: Foto hanya ikut jika memakai Download HTML)");
-        }
-
-        // Fitur 2: Download File HTML Mandiri Siap Upload (tertanam teks & foto Base64)
+        // Helper tersembunyi jika suatu saat perlu export HTML via Console (F12)
         function downloadStandaloneHTML() {
-            // Pastikan state terbaru sinkron dengan DOM
             for (let i = 0; i < 3; i++) {
                 const capEl = document.getElementById(`polaroid-caption-${i}`);
                 if (capEl) appState.captions[i] = capEl.textContent.trim();
             }
             applyStateToDOM();
 
-            // Kloning dokumen HTML saat ini agar kondisi terbersih terekspor
             const clonedDoc = document.documentElement.cloneNode(true);
-
-            // Pastikan layar amplop pembuka dalam keadaan tertutup saat file baru dibuka Oneng
             const clonedOverlay = clonedDoc.querySelector('#intro-overlay');
             if (clonedOverlay) {
                 clonedOverlay.classList.remove('opacity-0', 'pointer-events-none');
@@ -1213,19 +1087,14 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             if (clonedEnvelope) {
                 clonedEnvelope.classList.remove('envelope-open');
             }
-
-            // Tutup modal edit jika sedang terbuka saat tombol download ditekan
             const clonedModal = clonedDoc.querySelector('#customize-modal');
             if (clonedModal) {
                 clonedModal.classList.add('hidden');
                 clonedModal.classList.remove('flex');
             }
-
-            // Bersihkan toast notification sementara
             const clonedToast = clonedDoc.querySelector('#toast-container');
             if (clonedToast) clonedToast.innerHTML = '';
 
-            // Tanamkan defaultState baru ke dalam script agar saat dibuka di perangkat Oneng langsung memuat foto Base64 & teks terbaru
             const scripts = clonedDoc.querySelectorAll('script');
             scripts.forEach(script => {
                 if (script.textContent.includes('const defaultState =')) {
@@ -1248,8 +1117,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             a.click();
             document.body.removeChild(a);
             URL.revokeObjectURL(url);
-
-            showToast("File index.html siap upload berhasil diunduh! 🎉");
         }
 
         // -------------------------------------------------------------------
@@ -1265,7 +1132,6 @@ Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku a
             });
         }
 
-        // Jalankan pemuatan data tersimpan saat halaman dibuka
         window.addEventListener('DOMContentLoaded', loadInitialState);
     </script>
 </body>

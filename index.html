@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Selamat Ulang Tahun, Herlan! ✨</title>
+    <title>Selamat Ulang Tahun, Herlani! ✨</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,23 +117,23 @@
 
     <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
-    <!-- 1. LAYAR PEMBUKA: AMPLOP SURAT CINTA -->
+    <!-- 1. LAYAR PEMBUKA: AMPLOP SURAT -->
     <div id="intro-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-cream/95 backdrop-blur-md px-4 transition-opacity duration-700">
         <div class="text-center mb-8 animate-float">
             <span class="inline-block px-4 py-1.5 rounded-full bg-blush text-roseGold text-xs font-medium tracking-widest uppercase mb-3">
-                Sebuah Kejutan Kecil
+                Ada Sesuatu Buat Kamu
             </span>
             <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-warmCharcoal">
-                Untuk <span id="intro-name" class="italic text-roseGold">Herlani</span> Tersayang
+                Buat <span id="intro-name" class="italic text-roseGold">Oneng</span> ✨
             </h1>
-            <p class="text-mutedTaupe text-sm mt-2">Ketuk segel hati pada amplop untuk membuka suratmu</p>
+            <p class="text-mutedTaupe text-sm mt-2">Pencet love-nya buat buka suratnya ya</p>
         </div>
 
         <div id="envelope-box" onclick="openEnvelope()" class="envelope-wrapper cursor-pointer group relative w-72 sm:w-80 h-48 sm:h-52 select-none">
             <div class="absolute inset-0 bg-[#EED6D3] rounded-2xl shadow-soft border border-roseGold/20"></div>
             <div class="envelope-letter absolute inset-x-4 top-3 bottom-3 bg-white rounded-xl p-4 shadow-sm flex flex-col items-center justify-center text-center border border-blush">
-                <p class="font-handwriting text-2xl text-roseGold">Selamat Ulang Tahun!</p>
-                <p class="text-xs text-mutedTaupe mt-1">Ada doa & kejutan manis menunggumu...</p>
+                <p class="font-handwriting text-2xl text-roseGold">HBD Oneng! 🥳</p>
+                <p class="text-xs text-mutedTaupe mt-1">Buka bentar, ada sedikit kejutan...</p>
             </div>
             <div class="absolute inset-0 overflow-hidden rounded-2xl pointer-events-none">
                 <div class="absolute top-0 left-0 w-0 h-0 border-t-[96px] sm:border-t-[104px] border-t-transparent border-b-[96px] sm:border-b-[104px] border-b-transparent border-l-[144px] sm:border-l-[160px] border-l-[#F5E1DF]"></div>
@@ -141,8 +141,8 @@
                 <div class="absolute bottom-0 left-0 w-0 h-0 border-l-[144px] sm:border-l-[160px] border-l-transparent border-r-[144px] sm:border-r-[160px] border-r-transparent border-b-[105px] sm:border-b-[115px] border-b-[#FCECEB]"></div>
             </div>
             <div class="envelope-flap absolute top-0 left-0 w-0 h-0 z-20 pointer-events-none border-l-[144px] sm:border-l-[160px] border-l-transparent border-r-[144px] sm:border-r-[160px] border-r-transparent border-t-[108px] sm:border-t-[118px] border-t-[#E7C6C2] rounded-t-2xl drop-shadow-sm"></div>
-            <button type="button" aria-label="Buka Amplop" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 w-14 h-14 rounded-full bg-gradient-to-br from-roseGold to-deepRose text-white shadow-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border-2 border-white/40">
-                <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+            <button id="open-heart-btn" type="button" onclick="event.stopPropagation(); openEnvelope();" aria-label="Buka Amplop" class="cursor-pointer touch-manipulation absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-40 w-16 h-16 rounded-full bg-gradient-to-br from-roseGold to-deepRose text-white shadow-lg flex items-center justify-center group-hover:scale-110 active:scale-95 transition-transform duration-300 border-2 border-white/40">
+                <svg class="w-8 h-8 fill-current pointer-events-none" viewBox="0 0 24 24">
                     <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                 </svg>
             </button>
@@ -155,14 +155,14 @@
             <div class="flex items-center gap-2">
                 <span class="text-roseGold text-lg">✦</span>
                 <span class="font-serif font-semibold text-lg sm:text-xl tracking-wide text-warmCharcoal">
-                    Hari Spesial <span id="nav-name" class="text-roseGold italic">Herlani</span>
+                    Hari Spesial <span id="nav-name" class="text-roseGold italic">Oneng</span>
                 </span>
             </div>
 
             <div class="flex items-center gap-2 sm:gap-3">
-                <button id="music-toggle-btn" onclick="toggleMusic()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blush/80 hover:bg-blush text-deepRose text-xs sm:text-sm font-medium transition-all" title="Putar/Jeda Melodi Ulang Tahun">
+                <button id="music-toggle-btn" onclick="toggleMusic()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blush/80 hover:bg-blush text-deepRose text-xs sm:text-sm font-medium transition-all" title="Putar/Jeda Lagu">
                     <span id="music-icon">🎵</span>
-                    <span id="music-label" class="hidden sm:inline">Putar Melodi</span>
+                    <span id="music-label" class="hidden sm:inline">Putar Lagu</span>
                 </button>
                 <button onclick="openCustomizeModal()" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-roseGold hover:bg-deepRose text-white text-xs sm:text-sm font-medium shadow-sm transition-all">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -181,37 +181,37 @@
         <section id="letter-section" class="relative">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <p id="display-date-badge" class="inline-block px-4 py-1 rounded-full bg-blush text-deepRose text-xs font-medium tracking-widest uppercase mb-4">
-                    Happy Birthday, Sayangku
+                    Happy Birthday, Oneng!
                 </p>
                 <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold text-warmCharcoal leading-tight">
-                    Selamat Ulang Tahun, <span id="hero-name" class="italic text-roseGold">Herlani</span> ✨
+                    Selamat Ulang Tahun, <span class="italic text-roseGold">Herlani</span> ✨
                 </h2>
                 <p class="text-mutedTaupe text-sm sm:text-base mt-3">
-                    Hari ini semesta ikut merayakan hadirnya seseorang yang paling berharga dalam hidupku.
+                    Hari ini jatahnya kamu yang paling dirayain pokoknya.
                 </p>
             </div>
 
             <div class="relative bg-white/90 backdrop-blur-sm rounded-3xl p-6 sm:p-10 md:p-12 shadow-soft border border-blush">
                 <div class="flex justify-between items-center border-b border-blush pb-4 mb-6">
-                    <span class="font-handwriting text-2xl text-roseGold">Untukmu, <span id="letter-salutation-name">Herlani</span>...</span>
-                    <span class="text-xs text-mutedTaupe tracking-wider uppercase">Dengan Cinta</span>
+                    <span class="font-handwriting text-2xl text-roseGold">Buat <span id="letter-salutation-name">Oneng</span>...</span>
+                    <span class="text-xs text-mutedTaupe tracking-wider uppercase">Dari iiL</span>
                 </div>
 
-                <div id="letter-body" class="space-y-4 text-warmCharcoal/90 text-base sm:text-lg leading-relaxed font-normal whitespace-pre-line">Selamat bertambah usia ya, sayang. Terima kasih sudah hadir dan membuat hari-hariku jauh lebih hangat, penuh tawa, dan selalu punya alasan untuk terus ada.
+                <div id="letter-body" class="space-y-4 text-warmCharcoal/90 text-base sm:text-lg leading-relaxed font-normal whitespace-pre-line">Selamat ulang tahun ya, Oneng. Makasih banyak udah hadir dan bikin hari-hariku jauh lebih seru, lebih rame, dan nggak ngebosenin.
 
-Di usiamu yang baru ini, aku berdoa semoga semua hal baik selalu mendekat kepadamu. Semoga langkahmu selalu dimudahkan, hatimu selalu dilapangkan, dan senyum manismu tak pernah pudar.
+Di umur kamu yang ke-22 ini, semoga semua hal baik makin gampang datang ke kamu. Semoga urusan kamu dilancarin, rezekinya ngalir terus, sehat selalu, dan jangan sering-sering capek ya.
 
-Apa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku akan selalu ada di sampingmu mendukungmu, mendengarkan ceritamu, dan mencintaimu setiap hari.
+Apa pun yang lagi kamu kejar atau rencanain tahun ini, aku selalu dukung kamu dari samping. Kalau lagi capek atau butuh cerita, tinggal bilang aja, aku selalu ada buat kamu.
 
-Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
+Makasih udah bertahan sejauh ini ya ay, &lt;3</div>
 
                 <div class="mt-8 pt-6 border-t border-blush/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div>
-                        <p class="text-xs text-mutedTaupe uppercase tracking-wider">Selalu menyayangimu,</p>
-                        <p id="letter-sender" class="font-handwriting text-3xl text-deepRose mt-1">iiL ❤️</p>
+                        <p class="text-xs text-mutedTaupe uppercase tracking-wider">Yang selalu sayang kamu,</p>
+                        <p id="letter-sender" class="font-handwriting text-3xl text-deepRose mt-1">iiL &lt;3</p>
                     </div>
                     <button onclick="triggerCelebrationConfetti()" class="self-start sm:self-auto px-5 py-2.5 rounded-full bg-blush hover:bg-dustyPink/30 text-deepRose text-sm font-medium transition-colors flex items-center gap-2">
-                        <span>🎉</span> Tabur Kebahagiaan
+                        <span>🎉</span> Sebar Konfeti
                     </button>
                 </div>
             </div>
@@ -220,12 +220,12 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         <!-- 3. GALERI FOTO POLAROID -->
         <section id="gallery-section" class="space-y-8">
             <div class="text-center max-w-xl mx-auto">
-                <span class="text-roseGold text-xs font-semibold tracking-widest uppercase">Kepingan Cerita Kita</span>
+                <span class="text-roseGold text-xs font-semibold tracking-widest uppercase">Galeri Kita</span>
                 <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-warmCharcoal mt-1">
-                    Galeri Kenangan Manis
+                    Foto-Foto Favorit
                 </h3>
                 <p class="text-mutedTaupe text-sm mt-2">
-                    Klik pada bingkai foto di bawah ini jika ingin menggantinya dengan foto kenangan favorit kita dari galerimu.
+                    Tulisannya di bawah foto bisa langsung kamu pencet kalau mau diganti kata-katanya.
                 </p>
             </div>
 
@@ -234,19 +234,19 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                 <div class="polaroid-card bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-blush/60 sm:-rotate-2 flex flex-col">
                     <div class="relative group aspect-[4/5] w-full rounded-xl overflow-hidden bg-blush/40">
                         <img id="polaroid-img-0" 
-                             src="foto1.jpg" 
-                             onerror="this.src='https://placehold.co/600x750/F7E6E4/8E4A55?text=Senyum+Favoritku'"
-                             alt="Kenangan 1" 
+                             src="foto 1.jpeg" 
+                             onerror="this.src='https://placehold.co/600x750/F7E6E4/8E4A55?text=Foto+1'"
+                             alt="Foto Oneng 1" 
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <label for="upload-photo-0" class="cursor-pointer absolute inset-0 bg-warmCharcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white p-4 text-center">
                             <span class="w-10 h-10 rounded-full bg-white/25 backdrop-blur-sm flex items-center justify-center mb-2">📷</span>
-                            <span class="text-xs font-medium">Ganti Foto Ini</span>
+                            <span class="text-xs font-medium">Ganti Foto</span>
                         </label>
                         <input type="file" id="upload-photo-0" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 0)">
                     </div>
                     <div class="mt-4 text-center">
                         <p id="polaroid-caption-0" contenteditable="true" onblur="savePolaroidCaption(0)" class="font-handwriting text-2xl text-warmCharcoal focus:outline-none focus:bg-blush/40 rounded px-2">
-                            Senyum favoritku selamanya ✨
+                            Cantiknya aku terus ✨
                         </p>
                     </div>
                 </div>
@@ -255,19 +255,19 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                 <div class="polaroid-card bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-blush/60 sm:translate-y-3 sm:rotate-1 flex flex-col">
                     <div class="relative group aspect-[4/5] w-full rounded-xl overflow-hidden bg-blush/40">
                         <img id="polaroid-img-1" 
-                             src="foto2.jpg" 
-                             onerror="this.src='https://placehold.co/600x750/F7E6E4/8E4A55?text=Setiap+Detik+Bersamamu'"
-                             alt="Kenangan 2" 
+                             src="foto 2.jpeg" 
+                             onerror="this.src='https://placehold.co/600x750/F7E6E4/8E4A55?text=Foto+2'"
+                             alt="Foto Oneng 2" 
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <label for="upload-photo-1" class="cursor-pointer absolute inset-0 bg-warmCharcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white p-4 text-center">
                             <span class="w-10 h-10 rounded-full bg-white/25 backdrop-blur-sm flex items-center justify-center mb-2">📷</span>
-                            <span class="text-xs font-medium">Ganti Foto Ini</span>
+                            <span class="text-xs font-medium">Ganti Foto</span>
                         </label>
                         <input type="file" id="upload-photo-1" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 1)">
                     </div>
                     <div class="mt-4 text-center">
                         <p id="polaroid-caption-1" contenteditable="true" onblur="savePolaroidCaption(1)" class="font-handwriting text-2xl text-warmCharcoal focus:outline-none focus:bg-blush/40 rounded px-2">
-                            Setiap detik bersamamu berarti 🌸
+                            Seru banget kalo bareng kamu 🌸
                         </p>
                     </div>
                 </div>
@@ -276,19 +276,19 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                 <div class="polaroid-card bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-blush/60 sm:rotate-2 flex flex-col">
                     <div class="relative group aspect-[4/5] w-full rounded-xl overflow-hidden bg-blush/40">
                         <img id="polaroid-img-2" 
-                             src="foto3.jpg" 
-                             onerror="this.src='https://placehold.co/600x750/F7E6E4/8E4A55?text=Petualangan+Kita'"
-                             alt="Kenangan 3" 
+                             src="foto 3.jpeg" 
+                             onerror="this.src='https://placehold.co/600x750/F7E6E4/8E4A55?text=Foto+3'"
+                             alt="Foto Oneng 3" 
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <label for="upload-photo-2" class="cursor-pointer absolute inset-0 bg-warmCharcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white p-4 text-center">
                             <span class="w-10 h-10 rounded-full bg-white/25 backdrop-blur-sm flex items-center justify-center mb-2">📷</span>
-                            <span class="text-xs font-medium">Ganti Foto Ini</span>
+                            <span class="text-xs font-medium">Ganti Foto</span>
                         </label>
                         <input type="file" id="upload-photo-2" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 2)">
                     </div>
                     <div class="mt-4 text-center">
                         <p id="polaroid-caption-2" contenteditable="true" onblur="savePolaroidCaption(2)" class="font-handwriting text-2xl text-warmCharcoal focus:outline-none focus:bg-blush/40 rounded px-2">
-                            Menuju lebih banyak petualangan 🤍
+                            Semoga makin banyak jalan-jalannya 🤍
                         </p>
                     </div>
                 </div>
@@ -299,14 +299,14 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         <section id="cake-section" class="bg-white/90 rounded-3xl p-8 sm:p-12 shadow-soft border border-blush text-center relative overflow-hidden">
             <span class="text-roseGold text-xs font-semibold tracking-widest uppercase">Make a Wish</span>
             <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-warmCharcoal mt-1">
-                Pejamkan Mata & Tiup Lilinnya, <span id="cake-name" class="italic text-roseGold">Herlani</span>
+                Make a Wish Dulu, <span id="cake-name" class="italic text-roseGold">Oneng</span>
             </h3>
             <p id="cake-instruction" class="text-mutedTaupe text-sm mt-2 max-w-md mx-auto">
-                Ucapkan doa terbaikmu dalam hati, lalu klik lilin pada kue (atau gunakan tombol mikrofon untuk meniupnya!).
+                Doa dulu dalam hati ya, habis itu pencet lilinnya atau tiup langsung ke mic HP kamu!
             </p>
 
             <div class="relative w-64 h-64 mx-auto mt-8 mb-4 flex flex-col items-center justify-end select-none">
-                <div onclick="blowOutCandle()" class="cursor-pointer group relative flex flex-col items-center z-20 -mb-2" title="Klik untuk meniup lilin">
+                <div onclick="blowOutCandle()" class="cursor-pointer group relative flex flex-col items-center z-20 -mb-2" title="Pencet buat tiup lilin">
                     <div id="smoke-container" class="absolute -top-10 flex flex-col items-center pointer-events-none"></div>
                     <div id="candle-flame" class="candle-flame w-5 h-8 bg-gradient-to-t from-amber-500 via-yellow-300 to-white rounded-full mb-1"></div>
                     <div class="w-0.5 h-2.5 bg-warmCharcoal/80"></div>
@@ -341,8 +341,8 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             </div>
 
             <div id="wish-granted-banner" class="hidden max-w-md mx-auto my-4 p-4 rounded-2xl bg-blush/70 border border-dustyPink/40 text-deepRose">
-                <p class="font-serif text-xl font-semibold">Yeay! Selamat Ulang Tahun, <span id="wish-name">Herlani</span>! 🎉</p>
-                <p class="text-xs sm:text-sm mt-1">Semoga setiap harapan yang baru saja kamu bisikkan segera menjadi nyata.</p>
+                <p class="font-serif text-xl font-semibold">Yeay! HBD ke-22, <span id="wish-name">Oneng</span>! 🎉</p>
+                <p class="text-xs sm:text-sm mt-1">Semoga semua yang kamu semogakan tahun ini kejadian semua ya. Aamiin!</p>
             </div>
 
             <div class="flex flex-wrap items-center justify-center gap-3 mt-6">
@@ -350,10 +350,10 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                     <span>🌬️</span> Tiup Lilin
                 </button>
                 <button id="mic-blow-btn" onclick="startMicBlowDetection()" class="px-5 py-2.5 rounded-full bg-blush hover:bg-dustyPink/30 text-deepRose text-sm font-medium transition-all flex items-center gap-2">
-                    <span>🎙️</span> Tiup Pakai Mikrofon
+                    <span>🎙️</span> Tiup Pakai Mic
                 </button>
                 <button id="relight-btn" onclick="relightCandle()" class="hidden px-5 py-2.5 rounded-full bg-cream border border-roseGold/40 text-roseGold hover:bg-blush text-sm font-medium transition-all">
-                    🔥 Nyalakan Lagi
+                    🔥 Nyalain Lagi
                 </button>
             </div>
         </section>
@@ -361,12 +361,12 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         <!-- 5. KARTU HARAPAN / VOUCHER KENCAN -->
         <section id="wishes-section" class="space-y-8 pb-10">
             <div class="text-center max-w-xl mx-auto">
-                <span class="text-roseGold text-xs font-semibold tracking-widest uppercase">Kado Kecil Untukmu</span>
+                <span class="text-roseGold text-xs font-semibold tracking-widest uppercase">Kado Kecil</span>
                 <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-warmCharcoal mt-1">
-                    Kartu Harapan & Voucher Kencan
+                    Gacha Voucher Buat Oneng
                 </h3>
                 <p class="text-mutedTaupe text-sm mt-2">
-                    Tarik satu kartu kejutan di bawah ini. Apa pun yang kamu dapat, bisa langsung kamu klaim kepadaku kapan saja!
+                    Coba tarik satu kartu di bawah. Dapat apa pun langsung screenshot aja, tinggal tagih ke aku!
                 </p>
             </div>
 
@@ -376,9 +376,9 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                         <div class="w-14 h-14 mx-auto rounded-2xl bg-blush text-roseGold flex items-center justify-center text-2xl shadow-inner">
                             💌
                         </div>
-                        <h4 class="font-serif text-2xl font-semibold text-warmCharcoal">Kartu Kejutan Ulang Tahun</h4>
+                        <h4 class="font-serif text-2xl font-semibold text-warmCharcoal">Kartu Kejutan</h4>
                         <p class="text-xs sm:text-sm text-mutedTaupe">
-                            Tekan tombol di bawah untuk mengocok dan mengambil kartu hadiah spesialmu.
+                            Pencet tombol di bawah buat ngambil voucher random kamu.
                         </p>
                     </div>
 
@@ -391,17 +391,17 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                             Traktir Jajan
                         </h4>
                         <p id="voucher-desc" class="text-sm text-mutedTaupe leading-relaxed">
-                            Berlaku untuk Herlani kalau mau makan sesuatu aku beliin!
+                            Berlaku buat Oneng kalau lagi pengen jajan apa aja, aku yang bayarin!
                         </p>
                         <div class="pt-2">
-                            <span class="text-[11px] text-roseGold font-medium">✨ Screenshot kartu ini untuk menukarkannya ✨</span>
+                            <span class="text-[11px] text-roseGold font-medium">✨ Screenshot kartu ini terus kirim ke aku ya ✨</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="mt-6 flex justify-center">
                     <button onclick="drawBirthdayCard()" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-roseGold to-deepRose hover:opacity-95 text-white font-medium text-sm sm:text-base shadow-md hover:shadow-lg transform active:scale-95 transition-all flex items-center gap-2">
-                        <span>✨</span> <span id="draw-btn-text">Tarik Kartu Kejutan</span>
+                        <span>✨</span> <span id="draw-btn-text">Tarik Kartu</span>
                     </button>
                 </div>
             </div>
@@ -412,10 +412,10 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
     <!-- FOOTER -->
     <footer class="border-t border-blush bg-white/60 py-8 text-center px-4">
         <p class="font-serif italic text-lg text-warmCharcoal">
-            Dibuat khusus dengan sepenuh hati untuk ulang tahun <span id="footer-name" class="text-roseGold font-semibold">Herlani</span> ❤️
+            Dibikin khusus buat ulang tahun <span id="footer-name" class="text-roseGold font-semibold">Oneng</span> — dari iiL &lt;3
         </p>
         <p class="text-xs text-mutedTaupe mt-1">
-            Semoga tahun ini menjadi bab paling indah dalam hidupmu.
+            Sehat terus dan bahagia selalu ya ay.
         </p>
     </footer>
 
@@ -423,29 +423,29 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
     <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-warmCharcoal/50 backdrop-blur-sm p-4">
         <div class="bg-cream w-full max-w-lg rounded-3xl p-6 sm:p-8 shadow-2xl border border-blush max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between border-b border-blush pb-4 mb-5">
-                <h3 class="font-serif text-2xl font-semibold text-warmCharcoal">Kustomisasi Ucapan</h3>
+                <h3 class="font-serif text-2xl font-semibold text-warmCharcoal">Edit Ucapan</h3>
                 <button onclick="closeCustomizeModal()" class="w-8 h-8 rounded-full bg-blush text-deepRose flex items-center justify-center hover:bg-dustyPink/30">✕</button>
             </div>
 
             <div class="space-y-4 text-sm">
                 <div>
-                    <label class="block font-medium text-warmCharcoal mb-1">Nama Panggilan Pasangan</label>
-                    <input type="text" id="input-partner-name" value="Herlani" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
+                    <label class="block font-medium text-warmCharcoal mb-1">Nama Panggilan</label>
+                    <input type="text" id="input-partner-name" value="Oneng" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
                 </div>
 
                 <div>
-                    <label class="block font-medium text-warmCharcoal mb-1">Label Tanggal / Ucapan Singkat Atas</label>
-                    <input type="text" id="input-date-badge" value="Happy Birthday, Sayangku" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
+                    <label class="block font-medium text-warmCharcoal mb-1">Label Atas</label>
+                    <input type="text" id="input-date-badge" value="Happy Birthday, Oneng!" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
                 </div>
 
                 <div>
-                    <label class="block font-medium text-warmCharcoal mb-1">Isi Surat Ucapan</label>
+                    <label class="block font-medium text-warmCharcoal mb-1">Isi Surat</label>
                     <textarea id="input-letter-body" rows="6" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold leading-relaxed"></textarea>
                 </div>
 
                 <div>
-                    <label class="block font-medium text-warmCharcoal mb-1">Nama / Tanda Tangan Pengirim</label>
-                    <input type="text" id="input-sender-name" value="iiL ❤️" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
+                    <label class="block font-medium text-warmCharcoal mb-1">Nama Pengirim</label>
+                    <input type="text" id="input-sender-name" value="iiL <3" class="w-full px-4 py-2.5 rounded-xl bg-white border border-dustyPink/50 focus:outline-none focus:border-roseGold">
                 </div>
             </div>
 
@@ -458,7 +458,7 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                         Batal
                     </button>
                     <button onclick="saveCustomization()" class="px-6 py-2.5 rounded-full bg-roseGold hover:bg-deepRose text-white text-sm font-medium shadow-sm">
-                        Simpan Perubahan
+                        Simpan
                     </button>
                 </div>
             </div>
@@ -467,59 +467,59 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
 
     <!-- JAVASCRIPT -->
     <script>
-        const STORAGE_KEY = 'Herlani_birthday_custom_data_v3';
+        const STORAGE_KEY = 'oneng_birthday_custom_data_v5';
 
         const defaultState = {
-            partnerName: "Herlani",
-            dateBadge: "Happy Birthday, Sayangku",
-            letterBody: "Selamat bertambah usia ya, sayang. Terima kasih sudah hadir dan membuat hari-hariku jauh lebih hangat, penuh tawa, dan selalu punya alasan untuk terus ada.\n\nDi usiamu yang baru ini, aku berdoa semoga semua hal baik selalu mendekat kepadamu. Semoga langkahmu selalu dimudahkan, hatimu selalu dilapangkan, dan senyum manismu tak pernah pudar.\n\nApa pun yang sedang kamu impikan dan perjuangkan tahun ini, ingatlah bahwa aku akan selalu ada di sampingmu mendukungmu, mendengarkan ceritamu, dan mencintaimu setiap hari.\n\nTerima Kasih udah bertahan 22 tahun ini ya ay, <3",
-            senderName: "iiL ❤️",
+            partnerName: "Oneng",
+            dateBadge: "Happy Birthday, Oneng!",
+            letterBody: "Selamat ulang tahun ya, Oneng. Makasih banyak udah hadir dan bikin hari-hariku jauh lebih seru, lebih rame, dan nggak ngebosenin.\n\nDi umur kamu yang ke-22 ini, semoga semua hal baik makin gampang datang ke kamu. Semoga urusan kamu dilancarin, rezekinya ngalir terus, sehat selalu, dan jangan sering-sering capek ya.\n\nApa pun yang lagi kamu kejar atau rencanain tahun ini, aku selalu dukung kamu dari samping. Kalau lagi capek atau butuh cerita, tinggal bilang aja, aku selalu ada buat kamu.\n\nMakasih udah bertahan sejauh ini ya ay, <3",
+            senderName: "iiL <3",
             captions: [
-                "Senyum favoritku selamanya ✨",
-                "Setiap detik bersamamu berarti 🌸",
-                "Menuju lebih banyak petualangan 🤍"
+                "Cantiknya aku terus ✨",
+                "Seru banget kalo bareng kamu 🌸",
+                "Semoga makin banyak jalan-jalannya 🤍"
             ],
-            photos: ["foto1.jpg", "foto2.jpg", "foto3.jpg"]
+            photos: ["foto 1.jpeg", "foto 2.jpeg", "foto 3.jpeg"]
         };
 
         let appState = JSON.parse(JSON.stringify(defaultState));
 
         const birthdayCards = [
             {
-                tag: "Voucher Kencan Manis",
+                tag: "Voucher Jajan",
                 icon: "🍨",
-                title: "Traktir Makan yang Herlani mau",
-                desc: "Berlaku untuk Herlani kalau mau makan sesuatu aku beliin!"
+                title: "Traktir Apa Aja yang Oneng Mau",
+                desc: "Berlaku buat Oneng kalau lagi ngidam makanan atau jajan sesuatu, tinggal tunjuk aku yang bayarin!"
             },
             {
-                tag: "Voucher Spesial",
-                icon: "🕯️",
-                title: "Makan Romantis Berdua",
-                desc: "Kamu bebas pilih tempat makan favoritmu!"
+                tag: "Voucher Makan",
+                icon: "🍜",
+                title: "Makan Enak Berdua",
+                desc: "Kamu bebas pilih tempat makan favorit kamu, nggak pake wacana!"
             },
             {
-                tag: "Voucher Hiburan",
+                tag: "Voucher Nonton",
                 icon: "🎬",
-                title: "Bebas Pilih Film & Camilan",
-                desc: "Movie date di bioskop atau maraton film di rumah—kamu yang pegang kendali penuh atas judul filmnya!"
+                title: "Nonton + Jajan Bebas Pilih",
+                desc: "Mau ke bioskop atau maraton film bareng, kamu yang tentuin judulnya!"
             },
             {
-                tag: "Harapan & Doa",
+                tag: "Doa Baik",
                 icon: "🌸",
-                title: "Tahun Penuh Kebahagiaan",
-                desc: "Semoga di usia baru ini hatimu selalu tenang, rezekimu lancar, dan semua rencana baikmu terwujud satu per satu."
+                title: "Tahun Ini Makin Lancar",
+                desc: "Semoga di umur 22 ini hati kamu selalu tenang, urusan dilancarin, dan yang lagi dikerjain cepet beres semua."
             },
             {
-                tag: "Voucher Manja",
-                icon: "🚗",
-                title: "Layanan Antar-Jemput VIP",
-                desc: "Kapan pun kamu butuh ditemani pergi atau malas keluar sendirian, sopir pribadimu siap sedia 24/7."
+                tag: "Voucher Ojek Pribadi",
+                icon: "🛵",
+                title: "Antar-Jemput Kapan Aja",
+                desc: "Kapan pun kamu butuh ditemenin keluar atau males pergi sendirian, aku siap nganterin."
             },
             {
                 tag: "Kartu Spesial",
                 icon: "🤗",
-                title: "Pelukan Hangat Tanpa Batas",
-                desc: "Bisa diklaim kapan saja saat kamu sedang capek, kangen, atau sekadar butuh tempat bersandar."
+                title: "Peluk & Dengerin Cerita",
+                desc: "Bisa diklaim kapan aja pas kamu lagi capek, badmood, atau kangen."
             }
         ];
 
@@ -529,9 +529,11 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         let audioCtx = null;
         let isPlayingMusic = false;
         let musicTimeoutIds = [];
+        let isEnvelopeOpened = false;
 
         function showToast(message) {
             const container = document.getElementById('toast-container');
+            if (!container) return;
             const toast = document.createElement('div');
             toast.className = 'bg-warmCharcoal/95 text-cream px-4 py-3 rounded-2xl shadow-lg text-xs sm:text-sm flex items-center gap-2 transform transition-all duration-300 translate-y-4 opacity-0 border border-roseGold/30';
             toast.innerHTML = `<span class="text-dustyPink">✦</span><span>${message}</span>`;
@@ -548,26 +550,37 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         }
 
         function openEnvelope() {
+            if (isEnvelopeOpened) return;
+            isEnvelopeOpened = true;
+
             const envelope = document.getElementById('envelope-box');
             const overlay = document.getElementById('intro-overlay');
             
-            envelope.classList.add('envelope-open');
-            playBirthdayMelody();
+            if (envelope) envelope.classList.add('envelope-open');
 
             setTimeout(() => {
-                overlay.classList.add('opacity-0', 'pointer-events-none');
-                triggerCelebrationConfetti();
+                if (overlay) {
+                    overlay.classList.add('opacity-0', 'pointer-events-none');
+                }
+                try { triggerCelebrationConfetti(); } catch (e) {}
                 setTimeout(() => {
-                    overlay.style.display = 'none';
+                    if (overlay) overlay.style.display = 'none';
                 }, 700);
-            }, 1150);
+            }, 1100);
+
+            try {
+                playBirthdayMelody();
+            } catch (e) {}
         }
 
         function playBirthdayMelody() {
             if (isPlayingMusic) return;
             try {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (!AudioContextClass) return;
+
                 if (!audioCtx) {
-                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                    audioCtx = new AudioContextClass();
                 }
                 if (audioCtx.state === 'suspended') {
                     audioCtx.resume();
@@ -630,7 +643,7 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             if (audioCtx) {
                 audioCtx.close().then(() => {
                     audioCtx = null;
-                });
+                }).catch(() => {});
             }
             isPlayingMusic = false;
             updateMusicUI(false);
@@ -639,23 +652,18 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         function toggleMusic() {
             if (isPlayingMusic) {
                 stopBirthdayMelody();
-                showToast("Melodi dijeda");
+                showToast("Lagu dijeda");
             } else {
                 playBirthdayMelody();
-                showToast("Memutar melodi ulang tahun 🎶");
+                showToast("Muter lagu ulang tahun 🎶");
             }
         }
 
         function updateMusicUI(playing) {
             const icon = document.getElementById('music-icon');
             const label = document.getElementById('music-label');
-            if (playing) {
-                icon.textContent = "🎶";
-                label.textContent = "Jeda Melodi";
-            } else {
-                icon.textContent = "🎵";
-                label.textContent = "Putar Melodi";
-            }
+            if (icon) icon.textContent = playing ? "🎶" : "🎵";
+            if (label) label.textContent = playing ? "Jeda Lagu" : "Putar Lagu";
         }
 
         function blowOutCandle() {
@@ -669,20 +677,22 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             const micBtn = document.getElementById('mic-blow-btn');
             const relightBtn = document.getElementById('relight-btn');
 
-            flame.classList.add('blown-out');
+            if (flame) flame.classList.add('blown-out');
 
-            smokeContainer.innerHTML = '';
-            for (let i = 0; i < 3; i++) {
-                const puff = document.createElement('div');
-                puff.className = 'smoke-puff w-3 h-3 rounded-full bg-gray-400/50 blur-[2px]';
-                puff.style.animationDelay = `${i * 0.2}s`;
-                smokeContainer.appendChild(puff);
+            if (smokeContainer) {
+                smokeContainer.innerHTML = '';
+                for (let i = 0; i < 3; i++) {
+                    const puff = document.createElement('div');
+                    puff.className = 'smoke-puff w-3 h-3 rounded-full bg-gray-400/50 blur-[2px]';
+                    puff.style.animationDelay = `${i * 0.2}s`;
+                    smokeContainer.appendChild(puff);
+                }
             }
 
-            banner.classList.remove('hidden');
-            blowBtn.classList.add('hidden');
-            micBtn.classList.add('hidden');
-            relightBtn.classList.remove('hidden');
+            if (banner) banner.classList.remove('hidden');
+            if (blowBtn) blowBtn.classList.add('hidden');
+            if (micBtn) micBtn.classList.add('hidden');
+            if (relightBtn) relightBtn.classList.remove('hidden');
 
             if (micStream) {
                 micStream.getTracks().forEach(track => track.stop());
@@ -708,14 +718,15 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             if (!isCandleLit) return;
             try {
                 micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
-                const tempCtx = new (window.AudioContext || window.webkitAudioContext)();
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                const tempCtx = new AudioContextClass();
                 const source = tempCtx.createMediaStreamSource(micStream);
                 const analyser = tempCtx.createAnalyser();
                 analyser.fftSize = 256;
                 source.connect(analyser);
 
                 const dataArray = new Uint8Array(analyser.frequencyBinCount);
-                showToast("Mikrofon aktif! Tiup ke arah HP/laptopmu sekarang 🌬️");
+                showToast("Mic nyala! Coba tiup ke arah HP/laptop kamu 🌬️");
 
                 function detectBlow() {
                     if (!isCandleLit || !micStream) {
@@ -738,7 +749,7 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
                 }
                 detectBlow();
             } catch (err) {
-                showToast("Izin mikrofon tidak tersedia. Kamu bisa klik langsung lilinnya ya!");
+                showToast("Mic-nya nggak diizinin browser, pencet langsung lilinnya aja ya!");
             }
         }
 
@@ -766,7 +777,7 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             document.getElementById('voucher-icon').textContent = selected.icon;
             document.getElementById('voucher-title').textContent = selected.title;
             document.getElementById('voucher-desc').textContent = selected.desc;
-            btnText.textContent = "Tarik Kartu Lainnya";
+            btnText.textContent = "Tarik Lagi";
 
             if (typeof confetti === 'function') {
                 confetti({
@@ -813,19 +824,19 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             if (!file) return;
 
             if (!file.type.startsWith('image/')) {
-                showToast("Mohon pilih file gambar yang valid.");
+                showToast("Pilih file gambar yang bener ya.");
                 return;
             }
 
             try {
-                showToast("Memproses & menyimpan foto...");
+                showToast("Lagi nyimpen foto...");
                 const compressedBase64 = await compressImageToDataURL(file, 800, 0.78);
                 document.getElementById(`polaroid-img-${index}`).src = compressedBase64;
                 appState.photos[index] = compressedBase64;
                 persistStateToLocalStorage();
-                showToast("Foto kenangan berhasil diperbarui! 📷");
+                showToast("Foto berhasil diganti! 📷");
             } catch (err) {
-                showToast("Gagal memproses foto. Coba pilih foto lain.");
+                showToast("Gagal ganti foto, coba pilih yang lain.");
             }
         }
 
@@ -835,7 +846,7 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             const text = captionEl.textContent.trim();
             appState.captions[index] = text || defaultState.captions[index];
             persistStateToLocalStorage();
-            showToast("Keterangan foto tersimpan ✨");
+            showToast("Tulisan foto kesimpen ✨");
         }
 
         function persistStateToLocalStorage() {
@@ -847,14 +858,13 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         }
 
         function applyStateToDOM() {
-            const name = appState.partnerName || "Herlani";
-            const nameIds = ['intro-name', 'nav-name', 'hero-name', 'letter-salutation-name', 'cake-name', 'wish-name', 'footer-name'];
+            const name = appState.partnerName || "Oneng";
+            const nameIds = ['intro-name', 'nav-name', 'letter-salutation-name', 'cake-name', 'wish-name', 'footer-name'];
             nameIds.forEach(id => {
                 const el = document.getElementById(id);
                 if (el) el.textContent = name;
             });
 
-            document.title = `Selamat Ulang Tahun, ${name}! ✨`;
             document.getElementById('display-date-badge').textContent = appState.dateBadge;
             document.getElementById('letter-body').textContent = appState.letterBody;
             document.getElementById('letter-sender').textContent = appState.senderName;
@@ -901,8 +911,8 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
         }
 
         function saveCustomization() {
-            appState.partnerName = document.getElementById('input-partner-name').value.trim() || "Herlani";
-            appState.dateBadge = document.getElementById('input-date-badge').value.trim() || "Happy Birthday";
+            appState.partnerName = document.getElementById('input-partner-name').value.trim() || "Oneng";
+            appState.dateBadge = document.getElementById('input-date-badge').value.trim() || "Happy Birthday, Oneng!";
             appState.letterBody = document.getElementById('input-letter-body').value.trim() || defaultState.letterBody;
             appState.senderName = document.getElementById('input-sender-name').value.trim() || defaultState.senderName;
 
@@ -914,7 +924,7 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             applyStateToDOM();
             persistStateToLocalStorage();
             closeCustomizeModal();
-            showToast("Ucapan berhasil diperbarui! ✨");
+            showToast("Ucapan kesimpen! ✨");
         }
 
         function resetAllCustomData() {
@@ -925,18 +935,20 @@ Terima Kasih udah bertahan 22 tahun ini ya ay, &lt;3</div>
             }
             applyStateToDOM();
             closeCustomizeModal();
-            showToast("Tampilan dikembalikan ke pengaturan awal.");
+            showToast("Udah balik ke awal lagi.");
         }
 
         function triggerCelebrationConfetti() {
-            if (typeof confetti === 'function') {
-                confetti({
-                    particleCount: 70,
-                    spread: 75,
-                    origin: { y: 0.6 },
-                    colors: ['#D89A9E', '#B76E79', '#F7E6E4', '#D4AF37', '#FFFFFF']
-                });
-            }
+            try {
+                if (typeof confetti === 'function') {
+                    confetti({
+                        particleCount: 70,
+                        spread: 75,
+                        origin: { y: 0.6 },
+                        colors: ['#D89A9E', '#B76E79', '#F7E6E4', '#D4AF37', '#FFFFFF']
+                    });
+                }
+            } catch (e) {}
         }
 
         window.addEventListener('DOMContentLoaded', loadInitialState);
